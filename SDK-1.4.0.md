@@ -20,7 +20,7 @@ maven { url '<nossa-url-repo-privada>' }
 Em seguida adicione a dependência a base do nosso SDK mci-kit no gradle do seu aplicativo:
 ```groovy
 dependencies {
-    implementation 'kit.merci:mci-kit:1.3.2'
+    implementation 'kit.merci:mci-kit:1.4.0'
 }
 ```
 ​
